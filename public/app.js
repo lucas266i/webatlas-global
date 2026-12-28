@@ -94,7 +94,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("dialogLayer").hi
 options($("newCategory"),CATEGORIES.map(([n,c])=>[c,n]),"Sin clasificar");options($("newCountry"),Object.entries(COUNTRIES).sort((a,b)=>a[1].localeCompare(b[1],"es")),"No identificado");options($("newLanguage"),Object.entries(LANGUAGES),"No identificado");
 $("addForm").onsubmit=e=>{e.preventDefault();const u=safeURL($("newUrl").value);if(!u){$("addError").textContent="Introduce una URL válida que incluya un dominio.";return;}if(allSites().some(s=>siteKey(s.url)===siteKey(u.href))){$("addError").textContent="Este sitio ya está en el directorio.";return;}const cat=$("newCategory").value||"SC";const name=$("newName").value.trim()||host(u.href);const desc=$("newDesc").value.trim()||"Sitio añadido manualmente.";custom.unshift({name,url:u.href,cat,sub:cat==="SC"?"Sin clasificar":"Sitios personalizados",country:$("newCountry").value||"?",language:$("newLanguage").value||"?",desc,tags:desc,source:"custom"});put("custom",custom);$("dialogLayer").hidden=true;$("addForm").reset();home();$("source").value="custom";render();toast("Sitio añadido al catálogo personal");};
 updateFilters();render();setMode("topic");
-const remoteData="https://raw.githubusercontent.com/lucas266i/webatlas-global/main/public/data/";
+let remoteData="https://raw.githubusercontent.com/lucas266i/webatlas-global/main/public/data/";
+async function currentRevision(){try{const r=await fetch("https://api.github.com/repos/lucas266i/webatlas-global/git/ref/heads/main",{cache:"no-store"});if(!r.ok)return;const j=await r.json();if(/^[a-f0-9]{40}$/.test(j.object?.sha))remoteData="https://raw.githubusercontent.com/lucas266i/webatlas-global/"+j.object.sha+"/public/data/";}catch{}}
 async function readData(name){
   try{const r=await fetch(remoteData+name+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error();return await r.json();}
   catch{const r=await fetch("data/"+name,{cache:"no-store"});if(!r.ok)throw Error();return await r.json();}
@@ -102,6 +103,7 @@ async function readData(name){
 async function refreshCatalog(){
   $("updateStatus").textContent="Consultando catálogo persistente…";
   try{
+    await currentRevision();
     const [items,status,hist]=await Promise.all([readData("discovered.json"),readData("status.json"),readData("history.json")]);
     persisted=items.filter(s=>safeURL(s.url)&&s.status==="active"&&s.source==="verified");
     for(const s of persisted){if(!COUNTRIES[s.country]&&s.country!=="?"){try{COUNTRIES[s.country]=new Intl.DisplayNames(["es"],{type:"region"}).of(s.country)}catch{}}if(!LANGUAGES[s.language]&&s.language!=="?"){try{LANGUAGES[s.language]=new Intl.DisplayNames(["es"],{type:"language"}).of(s.language)}catch{}}}
