@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora sitios web del mundo por tema, país, idioma y descubre páginas similares.">
+<title>WebAtlas Global — Descubridor de sitios web</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sidebar" class="sidebar">
+  <a class="brand" href="#" id="home"><span class="logo">◉</span><span>WebAtlas <b>Global</b><small>Descubridor de sitios web</small></span></a>
+  <div class="side-main">
+    <div class="side-label">EXPLORAR</div>
+    <button data-view="explore" class="nav active"><span>⌕</span> Buscador</button>
+    <button data-view="saved" class="nav"><span>♡</span> Mis favoritos <small id="savedCount">0</small></button>
+    <button data-view="history" class="nav"><span>◷</span> Historial</button>
+    <div class="side-label categories-label">CATEGORÍAS <button id="allCats" class="side-link">Ver todas</button></div>
+    <div id="catNav" class="cat-nav"></div>
+  </div>
+  <div class="side-bottom"><div class="source-dot"></div><div><strong>Catálogo de partida</strong><small id="sideTotal">243 sitios · Fuentes abiertas</small></div></div>
+</aside>
+<main>
+  <header class="topbar"><button id="menuBtn" class="icon-button menu" aria-label="Abrir menú">☰</button><div class="crumb">Explorar <span>/</span> Directorio mundial</div><div class="top-actions"><button id="addBtn" class="text-button">＋ Añadir sitio</button><button id="themeBtn" class="icon-button" aria-label="Cambiar tema">☾</button></div></header>
+  <section class="hero">
+    <div class="eyebrow"><span class="signal"></span> EXPLORADOR WEB MUNDIAL</div>
+    <h1 id="heroTitle">Encuentra tu próxima<br><em>página de referencia.</em></h1>
+    <p id="heroDescription">Busca sitios web de cualquier temática y descubre otras páginas con contenidos relacionados.</p>
+    <div class="search-panel" id="searchPanel">
+      <div class="segmented" role="group" aria-label="Modo de búsqueda"><button class="selected" data-mode="topic">⌕ Buscar por tema</button><button data-mode="url">↗ Buscar páginas similares</button></div>
+      <form id="searchForm" class="search-form"><span class="search-icon">⌕</span><input id="query" autocomplete="off" placeholder="Ej. contabilidad, noticias, fútbol, cursos online…" aria-label="Tema o URL"><button class="primary" type="submit">Buscar <span>⌕</span></button></form>
+      <div class="quick"><span>Explora:</span><div id="quickSearches"></div></div>
+    </div>
+    <div class="decor"><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div><div class="orb orb4"></div><i></i><i></i><i></i><i></i></div>
+  </section>
+  <div class="content">
+    <div class="stats" id="stats">
+      <div class="stat"><div class="stat-icon indigo">▦</div><div><strong id="siteStat">243</strong><small>Sitios en catálogo</small></div></div>
+      <div class="stat"><div class="stat-icon teal">◉</div><div><strong id="countryStat">—</strong><small>Países de origen</small></div></div>
+      <div class="stat"><div class="stat-icon orange">◈</div><div><strong id="catStat">20</strong><small>Categorías</small></div></div>
+      <div class="stat"><div class="stat-icon purple">文</div><div><strong id="langStat">—</strong><small>Idiomas</small></div></div>
+    </div>
+    <section id="filterPanel" class="filters">
+      <div class="filter-head"><div><span class="filter-symbol">☷</span> <strong>Filtrar sitios</strong></div><button id="resetFilters" class="subtle">Limpiar filtros</button></div>
+      <div class="filter-grid">
+        <label>Categoría<select id="category"></select></label>
+        <label>Subcategoría<select id="subcategory"></select></label>
+        <label>País de origen<select id="country"></select></label>
+        <label>Idioma<select id="language"></select></label>
+        <label>Fuente<select id="source"><option value="">Todas las fuentes</option><option value="catalog">Catálogo</option><option value="verified">Catálogo verificado automáticamente</option><option value="wikidata">Descubrimiento abierto</option><option value="custom">Añadidos por mí</option></select></label><label>Verificación<select id="verifiedFilter"><option value="">Todos</option><option value="active">Enlace verificado</option><option value="pending">Sin verificación automática</option></select></label>
+      </div>
+    </section>
+    <section class="filters" style="margin-top:14px"><div class="filter-head"><strong>Actualización del directorio</strong><button class="subtle" id="reloadCatalog">Actualizar catálogo</button></div><div id="updateStatus" style="font-size:14px;color:var(--muted)">Cargando historial…</div><div class="search-links" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><a href="https://github.com/lucas266i/webatlas-global/actions/workflows/discover.yml" target="_blank" rel="noopener">Ejecutar descubrimiento manual en GitHub</a><button class="subtle" id="historyToggle">Ver historial</button></div><div id="updateHistory" hidden></div></section><section class="results" id="resultsSection">
+      <div class="result-head"><div><div class="result-eyebrow" id="resultEyebrow">DESCUBRIMIENTO</div><h2 id="resultTitle">Explora el directorio</h2><p id="resultMeta" aria-live="polite"></p></div><div class="result-actions"><select id="sort" aria-label="Ordenar resultados"><option value="relevance">Más relevantes</option><option value="az">Nombre A–Z</option><option value="country">País A–Z</option></select><div class="layout-switch"><button class="active" id="gridBtn" aria-label="Vista tarjetas">▦</button><button id="listBtn" aria-label="Vista lista">☰</button></div></div></div>
+      <div id="similarContext"></div><div id="webStatus" role="status"></div>
+      <div id="externalLinks"></div>
+      <div id="cards" class="cards"></div>
+      <div id="pagination" class="pagination"></div>
+    </section>
+    <footer>WebAtlas Global · El catálogo crece mediante GitHub Actions y fuentes abiertas. La verificación HTTP no garantiza la reputación del sitio. La búsqueda abierta utiliza Wikimedia y Wikidata; no indexa toda la web. Los países e idiomas de los sitios son orientativos.</footer>
+  </div>
+</main>
+<div id="dialogLayer" class="dialog-layer" hidden><section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog-head"><h2 id="dialogTitle">Añadir un sitio</h2><button id="closeDialog" class="icon-button" aria-label="Cerrar">×</button></div><form id="addForm"><label>URL de la página<input required id="newUrl" placeholder="https://ejemplo.com"></label><label>Nombre del sitio<input id="newName" placeholder="Nombre (opcional)"></label><div class="dialog-grid"><label>Categoría<select id="newCategory"></select></label><label>País<select id="newCountry"></select></label><label>Idioma<select id="newLanguage"></select></label></div><label>Descripción o palabras clave<input id="newDesc" placeholder="Ej. noticias, inversiones, cursos"></label><p id="addError" class="error"></p><button type="submit" class="primary">Guardar sitio</button></form></section></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="catalog.js"></script><script src="taxonomy.js"></script><script src="app.js"></script>
+</body></html>

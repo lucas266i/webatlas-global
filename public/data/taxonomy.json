@@ -1,0 +1,1957 @@
+[
+  [
+    "Educación infantil",
+    "T001",
+    "",
+    [
+      "Preescolar",
+      "Estimulación temprana",
+      "Educación Montessori",
+      "Educación Waldorf",
+      "Juegos educativos",
+      "Lectoescritura",
+      "Psicomotricidad",
+      "Material didáctico",
+      "Guarderías",
+      "Educación especial"
+    ]
+  ],
+  [
+    "Educación escolar",
+    "T002",
+    "",
+    [
+      "Primaria",
+      "Secundaria",
+      "Bachillerato",
+      "Educación virtual",
+      "Tareas escolares",
+      "Matemáticas escolares",
+      "Preparación de exámenes",
+      "Recursos docentes",
+      "Educación rural",
+      "Orientación escolar"
+    ]
+  ],
+  [
+    "Educación superior",
+    "T003",
+    "",
+    [
+      "Universidades",
+      "Pregrados",
+      "Maestrías",
+      "Doctorados",
+      "Especializaciones",
+      "Admisiones",
+      "Becas",
+      "Ranking universitario",
+      "Intercambios",
+      "Educación a distancia"
+    ]
+  ],
+  [
+    "Formación profesional",
+    "T004",
+    "",
+    [
+      "Cursos online",
+      "Certificaciones",
+      "Capacitación laboral",
+      "Formación técnica",
+      "Formación tecnológica",
+      "Aprendizaje práctico",
+      "Oficios",
+      "Carpintería",
+      "Electricidad",
+      "Refrigeración"
+    ]
+  ],
+  [
+    "Idiomas",
+    "T005",
+    "",
+    [
+      "Inglés",
+      "Francés",
+      "Alemán",
+      "Italiano",
+      "Portugués",
+      "Chino",
+      "Japonés",
+      "Coreano",
+      "Árabe",
+      "Español para extranjeros"
+    ]
+  ],
+  [
+    "Contabilidad",
+    "T006",
+    "",
+    [
+      "Contabilidad financiera",
+      "Contabilidad fiscal",
+      "Contabilidad pública",
+      "Contabilidad de costos",
+      "Auditoría",
+      "NIIF",
+      "Nómina",
+      "Facturación",
+      "Software contable",
+      "Contabilidad administrativa"
+    ]
+  ],
+  [
+    "Impuestos",
+    "T007",
+    "",
+    [
+      "IVA",
+      "Renta",
+      "ICA",
+      "Predial",
+      "Retenciones",
+      "Aduanas",
+      "Impuestos territoriales",
+      "Tributación internacional",
+      "Reformas tributarias",
+      "Asesoría fiscal"
+    ]
+  ],
+  [
+    "Empleo",
+    "T008",
+    "",
+    [
+      "Bolsa de trabajo",
+      "Trabajo remoto",
+      "Freelance",
+      "Reclutamiento",
+      "Empleo público",
+      "Trabajo temporal",
+      "Prácticas profesionales",
+      "Empleo internacional",
+      "Salarios",
+      "Orientación laboral"
+    ]
+  ],
+  [
+    "Emprendimiento",
+    "T009",
+    "",
+    [
+      "Startups",
+      "Incubadoras",
+      "Aceleradoras",
+      "Modelos de negocio",
+      "Planes de negocio",
+      "Franquicias",
+      "Economía social",
+      "Capital semilla",
+      "Mentoría",
+      "Validación de mercado"
+    ]
+  ],
+  [
+    "Gestión empresarial",
+    "T010",
+    "",
+    [
+      "ERP",
+      "CRM",
+      "Inventarios",
+      "Logística empresarial",
+      "Compras empresariales",
+      "Recursos humanos",
+      "Gestión de proyectos",
+      "Inteligencia empresarial",
+      "Gobernanza",
+      "Control de gestión"
+    ]
+  ],
+  [
+    "Marketing",
+    "T011",
+    "",
+    [
+      "SEO",
+      "Publicidad digital",
+      "Email marketing",
+      "Marketing de contenidos",
+      "Redes sociales",
+      "Analítica digital",
+      "Marketing de afiliados",
+      "Investigación de mercados",
+      "Branding",
+      "Optimización de conversiones"
+    ]
+  ],
+  [
+    "Ventas",
+    "T012",
+    "",
+    [
+      "Prospección",
+      "Negociación",
+      "Comercio exterior",
+      "Ventas B2B",
+      "Ventas B2C",
+      "Gestión comercial",
+      "Atención al cliente",
+      "Distribución",
+      "Comercio electrónico",
+      "Posventa"
+    ]
+  ],
+  [
+    "Banca",
+    "T013",
+    "",
+    [
+      "Banca digital",
+      "Banca comercial",
+      "Banca cooperativa",
+      "Cuentas bancarias",
+      "Transferencias",
+      "Préstamos",
+      "Crédito hipotecario",
+      "Pagos",
+      "Neobancos",
+      "Banca central"
+    ]
+  ],
+  [
+    "Finanzas personales",
+    "T014",
+    "",
+    [
+      "Presupuestos",
+      "Ahorro",
+      "Deudas",
+      "Educación financiera",
+      "Crédito personal",
+      "Seguros personales",
+      "Planificación financiera",
+      "Pensiones",
+      "Remesas",
+      "Comparadores financieros"
+    ]
+  ],
+  [
+    "Inversiones",
+    "T015",
+    "",
+    [
+      "Acciones",
+      "ETF",
+      "Fondos mutuos",
+      "Bonos",
+      "Inmobiliaria",
+      "Crowdfunding",
+      "Capital privado",
+      "Metales preciosos",
+      "Commodities",
+      "Inversión sostenible"
+    ]
+  ],
+  [
+    "Mercados financieros",
+    "T016",
+    "",
+    [
+      "Bolsas de valores",
+      "Corredores de bolsa",
+      "Análisis técnico",
+      "Análisis fundamental",
+      "Divisas",
+      "Derivados",
+      "Índices bursátiles",
+      "Datos de mercado",
+      "Gestión de riesgo",
+      "Calendarios económicos"
+    ]
+  ],
+  [
+    "Criptoactivos",
+    "T017",
+    "",
+    [
+      "Bitcoin",
+      "Ethereum",
+      "Solana",
+      "Blockchain",
+      "DeFi",
+      "Stablecoins",
+      "Exchanges",
+      "Wallets",
+      "Tokenización",
+      "Exploradores de bloques"
+    ]
+  ],
+  [
+    "Seguros",
+    "T018",
+    "",
+    [
+      "Seguros de vida",
+      "Seguros de salud",
+      "Seguros de vehículos",
+      "Seguros de hogar",
+      "Seguros de viaje",
+      "Seguros empresariales",
+      "Corredores",
+      "Reaseguros",
+      "Microseguros",
+      "Comparadores de pólizas"
+    ]
+  ],
+  [
+    "Economía",
+    "T019",
+    "",
+    [
+      "Macroeconomía",
+      "Microeconomía",
+      "Inflación",
+      "Política monetaria",
+      "Economía internacional",
+      "Comercio mundial",
+      "Economía laboral",
+      "Economía regional",
+      "Indicadores económicos",
+      "Estadísticas económicas"
+    ]
+  ],
+  [
+    "Prensa general",
+    "T020",
+    "",
+    [
+      "Periódicos",
+      "Agencias de noticias",
+      "Prensa local",
+      "Prensa regional",
+      "Prensa nacional",
+      "Prensa internacional",
+      "Agregadores",
+      "Fact checking",
+      "Periodismo de datos",
+      "Periodismo de investigación"
+    ]
+  ],
+  [
+    "Política",
+    "T021",
+    "",
+    [
+      "Elecciones",
+      "Partidos políticos",
+      "Parlamentos",
+      "Política internacional",
+      "Política local",
+      "Diplomacia",
+      "Políticas públicas",
+      "Democracia",
+      "Observatorios políticos",
+      "Relaciones internacionales"
+    ]
+  ],
+  [
+    "Medios audiovisuales",
+    "T022",
+    "",
+    [
+      "Televisión",
+      "Noticias en vídeo",
+      "Documentales",
+      "Canales en directo",
+      "Podcasts",
+      "Radio informativa",
+      "Productoras",
+      "Reportajes",
+      "Entrevistas",
+      "Guías de programación"
+    ]
+  ],
+  [
+    "Física",
+    "T023",
+    "",
+    [
+      "Mecánica",
+      "Termodinámica",
+      "Electromagnetismo",
+      "Física cuántica",
+      "Física nuclear",
+      "Óptica",
+      "Astrofísica",
+      "Física de partículas",
+      "Relatividad",
+      "Física aplicada"
+    ]
+  ],
+  [
+    "Astronomía",
+    "T024",
+    "",
+    [
+      "Observatorios",
+      "Astrofotografía",
+      "Exploración espacial",
+      "Planetas",
+      "Estrellas",
+      "Galaxias",
+      "Cosmología",
+      "Satélites",
+      "Telescopios",
+      "Misiones espaciales"
+    ]
+  ],
+  [
+    "Química",
+    "T025",
+    "",
+    [
+      "Química orgánica",
+      "Química inorgánica",
+      "Química analítica",
+      "Bioquímica",
+      "Química física",
+      "Materiales",
+      "Petroquímica",
+      "Química ambiental",
+      "Química industrial",
+      "Laboratorios"
+    ]
+  ],
+  [
+    "Biología",
+    "T026",
+    "",
+    [
+      "Genética",
+      "Microbiología",
+      "Ecología",
+      "Botánica",
+      "Zoología",
+      "Biología marina",
+      "Biología molecular",
+      "Evolución",
+      "Bioinformática",
+      "Biotecnología"
+    ]
+  ],
+  [
+    "Matemáticas",
+    "T027",
+    "",
+    [
+      "Álgebra",
+      "Geometría",
+      "Cálculo",
+      "Estadística",
+      "Probabilidad",
+      "Matemática discreta",
+      "Teoría de números",
+      "Optimización",
+      "Matemática aplicada",
+      "Educación matemática"
+    ]
+  ],
+  [
+    "Geología",
+    "T028",
+    "",
+    [
+      "Mineralogía",
+      "Petrología",
+      "Paleontología",
+      "Geofísica",
+      "Geotecnia",
+      "Vulcanología",
+      "Sismología",
+      "Sedimentología",
+      "Geología marina",
+      "Cartografía geológica"
+    ]
+  ],
+  [
+    "Investigación científica",
+    "T029",
+    "",
+    [
+      "Revistas científicas",
+      "Repositorios",
+      "Prepublicaciones",
+      "Bases bibliográficas",
+      "Datos abiertos",
+      "Metodología",
+      "Financiación científica",
+      "Redes académicas",
+      "Laboratorios",
+      "Ciencia ciudadana"
+    ]
+  ],
+  [
+    "Programación",
+    "T030",
+    "",
+    [
+      "Python",
+      "JavaScript",
+      "Java",
+      "C#",
+      "C++",
+      "Rust",
+      "Go",
+      "PHP",
+      "Ruby",
+      "TypeScript"
+    ]
+  ],
+  [
+    "Desarrollo web",
+    "T031",
+    "",
+    [
+      "HTML",
+      "CSS",
+      "Frontend",
+      "Backend",
+      "API REST",
+      "GraphQL",
+      "Frameworks",
+      "Aplicaciones web",
+      "Hosting",
+      "Accesibilidad web"
+    ]
+  ],
+  [
+    "Desarrollo móvil",
+    "T032",
+    "",
+    [
+      "Android",
+      "iOS",
+      "Flutter",
+      "React Native",
+      "Kotlin",
+      "Swift",
+      "Aplicaciones híbridas",
+      "Pruebas móviles",
+      "Tiendas de aplicaciones",
+      "Desarrollo multiplataforma"
+    ]
+  ],
+  [
+    "Inteligencia artificial",
+    "T033",
+    "",
+    [
+      "Aprendizaje automático",
+      "Redes neuronales",
+      "Modelos de lenguaje",
+      "Procesamiento de lenguaje natural",
+      "Visión artificial",
+      "IA generativa",
+      "Agentes IA",
+      "Robótica inteligente",
+      "MLOps",
+      "Ética de IA"
+    ]
+  ],
+  [
+    "Datos y analítica",
+    "T034",
+    "",
+    [
+      "Bases de datos",
+      "SQL",
+      "NoSQL",
+      "Data science",
+      "Big data",
+      "ETL",
+      "Visualización",
+      "Ingeniería de datos",
+      "Análisis predictivo",
+      "Datos abiertos"
+    ]
+  ],
+  [
+    "Infraestructura tecnológica",
+    "T035",
+    "",
+    [
+      "Cloud computing",
+      "Servidores",
+      "Contenedores",
+      "Kubernetes",
+      "DevOps",
+      "CI/CD",
+      "Redes",
+      "Almacenamiento",
+      "Monitoreo",
+      "Automatización"
+    ]
+  ],
+  [
+    "Software libre",
+    "T036",
+    "",
+    [
+      "Repositorios",
+      "Código abierto",
+      "Linux",
+      "Aplicaciones libres",
+      "Documentación",
+      "Distribuciones",
+      "Licencias",
+      "Comunidades",
+      "Alternativas de software",
+      "Autohospedaje"
+    ]
+  ],
+  [
+    "Hardware",
+    "T037",
+    "",
+    [
+      "Computadores",
+      "Componentes",
+      "Procesadores",
+      "Memorias",
+      "Placas base",
+      "Almacenamiento",
+      "Periféricos",
+      "Reparación",
+      "Electrónica",
+      "Impresión 3D"
+    ]
+  ],
+  [
+    "Telecomunicaciones",
+    "T038",
+    "",
+    [
+      "Fibra óptica",
+      "Telefonía móvil",
+      "Internet",
+      "5G",
+      "Satélites",
+      "Redes inalámbricas",
+      "Operadores",
+      "VoIP",
+      "Radiofrecuencia",
+      "Conectividad"
+    ]
+  ],
+  [
+    "Ciberseguridad",
+    "T039",
+    "",
+    [
+      "Seguridad web",
+      "Seguridad de redes",
+      "Seguridad móvil",
+      "Malware",
+      "Protección de identidad",
+      "Privacidad",
+      "Respuesta a incidentes",
+      "Forense digital",
+      "Vulnerabilidades",
+      "Laboratorios éticos"
+    ]
+  ],
+  [
+    "Privacidad digital",
+    "T040",
+    "",
+    [
+      "VPN",
+      "Navegadores privados",
+      "Mensajería cifrada",
+      "Gestores de contraseñas",
+      "Correo privado",
+      "Protección de datos",
+      "Antirrastreo",
+      "Seguridad de cuentas",
+      "Identidad digital",
+      "Cifrado"
+    ]
+  ],
+  [
+    "Fútbol",
+    "T041",
+    "",
+    [
+      "Ligas",
+      "Federaciones",
+      "Clubes",
+      "Fichajes",
+      "Estadísticas",
+      "Resultados",
+      "Canteras",
+      "Fútbol femenino",
+      "Arbitraje",
+      "Calendarios"
+    ]
+  ],
+  [
+    "Baloncesto",
+    "T042",
+    "",
+    [
+      "NBA",
+      "WNBA",
+      "Euroliga",
+      "Ligas nacionales",
+      "Resultados",
+      "Estadísticas",
+      "Jugadores",
+      "Entrenamiento",
+      "Baloncesto universitario",
+      "Baloncesto 3x3"
+    ]
+  ],
+  [
+    "Tenis",
+    "T043",
+    "",
+    [
+      "ATP",
+      "WTA",
+      "Grand Slam",
+      "Challenger",
+      "ITF",
+      "Rankings",
+      "Resultados",
+      "Estadísticas",
+      "Entrenamiento",
+      "Tenis juvenil"
+    ]
+  ],
+  [
+    "Béisbol",
+    "T044",
+    "",
+    [
+      "MLB",
+      "Ligas nacionales",
+      "Estadísticas",
+      "Resultados",
+      "Jugadores",
+      "Equipos",
+      "Entrenamiento",
+      "Historia",
+      "Béisbol juvenil",
+      "Softbol"
+    ]
+  ],
+  [
+    "Deportes de motor",
+    "T045",
+    "",
+    [
+      "Fórmula 1",
+      "MotoGP",
+      "Rally",
+      "NASCAR",
+      "IndyCar",
+      "WEC",
+      "Karting",
+      "Calendarios",
+      "Resultados",
+      "Estadísticas"
+    ]
+  ],
+  [
+    "Atletismo y ciclismo",
+    "T046",
+    "",
+    [
+      "Atletismo",
+      "Maratón",
+      "Carrera de montaña",
+      "Ciclismo de ruta",
+      "Ciclismo de montaña",
+      "Pista",
+      "BMX",
+      "Triatlón",
+      "Calendarios",
+      "Resultados"
+    ]
+  ],
+  [
+    "Deportes varios",
+    "T047",
+    "",
+    [
+      "Natación",
+      "Voleibol",
+      "Rugby",
+      "Hockey",
+      "Golf",
+      "Boxeo",
+      "Artes marciales",
+      "Gimnasia",
+      "Esquí",
+      "Surf"
+    ]
+  ],
+  [
+    "Música",
+    "T048",
+    "",
+    [
+      "Salsa",
+      "Merengue",
+      "Son cubano",
+      "Jazz",
+      "Rock",
+      "Pop",
+      "Electrónica",
+      "Clásica",
+      "Hip hop",
+      "Folclore"
+    ]
+  ],
+  [
+    "Radio",
+    "T049",
+    "",
+    [
+      "Emisoras locales",
+      "Radios internacionales",
+      "Radio online",
+      "Radio comunitaria",
+      "Radio musical",
+      "Radio pública",
+      "Radio privada",
+      "Radioafición",
+      "Directorios de radio",
+      "Podcasts"
+    ]
+  ],
+  [
+    "Industria musical",
+    "T050",
+    "",
+    [
+      "Discografías",
+      "Catálogos",
+      "Artistas",
+      "Sellos discográficos",
+      "Conciertos",
+      "Streaming musical",
+      "Producción musical",
+      "Instrumentos",
+      "Educación musical",
+      "Crítica musical"
+    ]
+  ],
+  [
+    "Historia",
+    "T051",
+    "",
+    [
+      "Historia antigua",
+      "Historia medieval",
+      "Historia moderna",
+      "Historia contemporánea",
+      "Historia de Colombia",
+      "Historia de América",
+      "Historia de Europa",
+      "Historia de Asia",
+      "Historia de África",
+      "Historia militar"
+    ]
+  ],
+  [
+    "Arqueología",
+    "T052",
+    "",
+    [
+      "Excavaciones",
+      "Hallazgos",
+      "Patrimonio arqueológico",
+      "Arqueología subacuática",
+      "Prehistoria",
+      "Arqueología clásica",
+      "Egyptología",
+      "Arqueología americana",
+      "Conservación",
+      "Revistas arqueológicas"
+    ]
+  ],
+  [
+    "Antropología",
+    "T053",
+    "",
+    [
+      "Antropología social",
+      "Antropología cultural",
+      "Antropología física",
+      "Etnografía",
+      "Antropología lingüística",
+      "Culturas indígenas",
+      "Antropología urbana",
+      "Antropología médica",
+      "Identidad cultural",
+      "Evolución humana"
+    ]
+  ],
+  [
+    "Arte",
+    "T054",
+    "",
+    [
+      "Pintura",
+      "Escultura",
+      "Dibujo",
+      "Arte contemporáneo",
+      "Arte digital",
+      "Arte urbano",
+      "Historia del arte",
+      "Galerías",
+      "Museos",
+      "Exposiciones"
+    ]
+  ],
+  [
+    "Literatura",
+    "T055",
+    "",
+    [
+      "Novela",
+      "Poesía",
+      "Cuento",
+      "Ensayo",
+      "Literatura clásica",
+      "Literatura infantil",
+      "Crítica literaria",
+      "Editoriales",
+      "Bibliotecas",
+      "Libros digitales"
+    ]
+  ],
+  [
+    "Patrimonio",
+    "T056",
+    "",
+    [
+      "Archivos históricos",
+      "Patrimonio mundial",
+      "Monumentos",
+      "Museos",
+      "Conservación",
+      "Bibliotecas digitales",
+      "Manuscritos",
+      "Colecciones",
+      "Patrimonio inmaterial",
+      "Restauración"
+    ]
+  ],
+  [
+    "Filosofía",
+    "T057",
+    "",
+    [
+      "Ética",
+      "Epistemología",
+      "Metafísica",
+      "Lógica",
+      "Filosofía política",
+      "Filosofía de la ciencia",
+      "Filosofía antigua",
+      "Filosofía moderna",
+      "Estética",
+      "Filosofía de la mente"
+    ]
+  ],
+  [
+    "Religión",
+    "T058",
+    "",
+    [
+      "Cristianismo",
+      "Islam",
+      "Judaísmo",
+      "Budismo",
+      "Hinduismo",
+      "Religiones indígenas",
+      "Teología",
+      "Historia religiosa",
+      "Textos religiosos",
+      "Estudios comparados"
+    ]
+  ],
+  [
+    "Derecho",
+    "T059",
+    "",
+    [
+      "Derecho civil",
+      "Derecho penal",
+      "Derecho laboral",
+      "Derecho administrativo",
+      "Derecho comercial",
+      "Derecho tributario",
+      "Derecho internacional",
+      "Derecho constitucional",
+      "Derechos humanos",
+      "Jurisprudencia"
+    ]
+  ],
+  [
+    "Gobierno",
+    "T060",
+    "",
+    [
+      "Ministerios",
+      "Municipios",
+      "Gobernaciones",
+      "Parlamentos",
+      "Contratación pública",
+      "Trámites",
+      "Transparencia",
+      "Entidades de control",
+      "Administración pública",
+      "Servicios ciudadanos"
+    ]
+  ],
+  [
+    "Justicia",
+    "T061",
+    "",
+    [
+      "Tribunales",
+      "Juzgados",
+      "Fiscalías",
+      "Defensorías",
+      "Procuradurías",
+      "Conciliación",
+      "Arbitraje",
+      "Consultas judiciales",
+      "Legislación",
+      "Asistencia jurídica"
+    ]
+  ],
+  [
+    "Medicina",
+    "T062",
+    "",
+    [
+      "Medicina general",
+      "Cardiología",
+      "Neurología",
+      "Oncología",
+      "Pediatría",
+      "Ginecología",
+      "Dermatología",
+      "Endocrinología",
+      "Traumatología",
+      "Medicina interna"
+    ]
+  ],
+  [
+    "Salud pública",
+    "T063",
+    "",
+    [
+      "Epidemiología",
+      "Vacunación",
+      "Prevención",
+      "Política sanitaria",
+      "Salud ambiental",
+      "Vigilancia epidemiológica",
+      "Enfermedades infecciosas",
+      "Salud ocupacional",
+      "Sistemas de salud",
+      "Estadísticas sanitarias"
+    ]
+  ],
+  [
+    "Salud mental",
+    "T064",
+    "",
+    [
+      "Psicología",
+      "Psiquiatría",
+      "Terapia",
+      "Ansiedad",
+      "Depresión",
+      "Estrés",
+      "Sueño",
+      "Adicciones",
+      "Apoyo emocional",
+      "Salud comunitaria"
+    ]
+  ],
+  [
+    "Nutrición",
+    "T065",
+    "",
+    [
+      "Educación nutricional",
+      "Alimentación saludable",
+      "Nutrientes",
+      "Seguridad alimentaria",
+      "Recetas",
+      "Alimentación infantil",
+      "Nutrición deportiva",
+      "Investigación nutricional",
+      "Alérgenos",
+      "Guías alimentarias"
+    ]
+  ],
+  [
+    "Odontología",
+    "T066",
+    "",
+    [
+      "Higiene oral",
+      "Ortodoncia",
+      "Periodoncia",
+      "Endodoncia",
+      "Prótesis",
+      "Implantología",
+      "Odontopediatría",
+      "Salud bucal",
+      "Cirugía oral",
+      "Investigación dental"
+    ]
+  ],
+  [
+    "Farmacia",
+    "T067",
+    "",
+    [
+      "Medicamentos",
+      "Farmacología",
+      "Farmacovigilancia",
+      "Farmacias",
+      "Información farmacéutica",
+      "Interacciones",
+      "Ensayos clínicos",
+      "Biotecnología farmacéutica",
+      "Regulación farmacéutica",
+      "Farmacia hospitalaria"
+    ]
+  ],
+  [
+    "Actividad física",
+    "T068",
+    "",
+    [
+      "Entrenamiento",
+      "Movilidad",
+      "Fuerza",
+      "Resistencia",
+      "Rehabilitación",
+      "Deporte recreativo",
+      "Calistenia",
+      "Yoga",
+      "Pilates",
+      "Medicina deportiva"
+    ]
+  ],
+  [
+    "Turismo",
+    "T069",
+    "",
+    [
+      "Guías de viaje",
+      "Destinos",
+      "Turismo cultural",
+      "Turismo rural",
+      "Ecoturismo",
+      "Turismo gastronómico",
+      "Turismo urbano",
+      "Turismo de aventura",
+      "Excursiones",
+      "Oficinas de turismo"
+    ]
+  ],
+  [
+    "Transporte",
+    "T070",
+    "",
+    [
+      "Vuelos",
+      "Trenes",
+      "Autobuses",
+      "Metro",
+      "Transporte marítimo",
+      "Transporte urbano",
+      "Alquiler de vehículos",
+      "Movilidad compartida",
+      "Rutas",
+      "Comparadores"
+    ]
+  ],
+  [
+    "Alojamiento",
+    "T071",
+    "",
+    [
+      "Hoteles",
+      "Hostales",
+      "Apartamentos",
+      "Vivienda vacacional",
+      "Campings",
+      "Albergues",
+      "Resorts",
+      "Intercambio de casas",
+      "Reservas",
+      "Comparadores"
+    ]
+  ],
+  [
+    "Geografía",
+    "T072",
+    "",
+    [
+      "Mapas",
+      "Cartografía",
+      "Geografía física",
+      "Geografía humana",
+      "GIS",
+      "Datos geográficos",
+      "Teledetección",
+      "Demografía",
+      "Toponimia",
+      "Ordenamiento territorial"
+    ]
+  ],
+  [
+    "Comercio electrónico",
+    "T073",
+    "",
+    [
+      "Marketplaces",
+      "Tiendas online",
+      "Mayoristas",
+      "Comercio minorista",
+      "Cupones",
+      "Comparadores",
+      "Productos usados",
+      "Comercio B2B",
+      "Pagos electrónicos",
+      "Logística"
+    ]
+  ],
+  [
+    "Moda",
+    "T074",
+    "",
+    [
+      "Ropa",
+      "Calzado",
+      "Accesorios",
+      "Moda sostenible",
+      "Diseñadores",
+      "Textiles",
+      "Moda infantil",
+      "Alta costura",
+      "Ropa deportiva",
+      "Moda vintage"
+    ]
+  ],
+  [
+    "Hogar",
+    "T075",
+    "",
+    [
+      "Muebles",
+      "Decoración",
+      "Electrodomésticos",
+      "Iluminación",
+      "Cocina",
+      "Organización",
+      "Jardinería",
+      "Textiles para el hogar",
+      "Ferretería",
+      "Domótica"
+    ]
+  ],
+  [
+    "Automóviles",
+    "T076",
+    "",
+    [
+      "Vehículos nuevos",
+      "Vehículos usados",
+      "Repuestos",
+      "Talleres",
+      "Seguros de autos",
+      "Comparadores",
+      "Electromovilidad",
+      "Mantenimiento",
+      "Accesorios",
+      "Noticias automotrices"
+    ]
+  ],
+  [
+    "Motocicletas",
+    "T077",
+    "",
+    [
+      "Motocicletas nuevas",
+      "Motocicletas usadas",
+      "Repuestos",
+      "Accesorios",
+      "Seguridad vial",
+      "Mantenimiento",
+      "Movilidad eléctrica",
+      "Viajes",
+      "Talleres",
+      "Noticias de motociclismo"
+    ]
+  ],
+  [
+    "Diseño gráfico",
+    "T078",
+    "",
+    [
+      "Ilustración",
+      "Tipografía",
+      "Identidad visual",
+      "Infografía",
+      "Edición de imagen",
+      "Plantillas",
+      "Branding",
+      "Cartelería",
+      "Recursos gráficos",
+      "Diseño editorial"
+    ]
+  ],
+  [
+    "Diseño digital",
+    "T079",
+    "",
+    [
+      "UX",
+      "UI",
+      "Prototipos",
+      "Design systems",
+      "Accesibilidad",
+      "Investigación de usuarios",
+      "Diseño web",
+      "Animación",
+      "Motion graphics",
+      "Portafolios"
+    ]
+  ],
+  [
+    "Fotografía",
+    "T080",
+    "",
+    [
+      "Fotografía documental",
+      "Fotografía artística",
+      "Fotografía de paisaje",
+      "Fotografía de retrato",
+      "Fotografía de producto",
+      "Edición fotográfica",
+      "Bancos de imágenes",
+      "Cámaras",
+      "Tutoriales",
+      "Comunidades"
+    ]
+  ],
+  [
+    "Arquitectura",
+    "T081",
+    "",
+    [
+      "Diseño arquitectónico",
+      "Urbanismo",
+      "Arquitectura sostenible",
+      "BIM",
+      "Planos",
+      "Construcción residencial",
+      "Arquitectura comercial",
+      "Paisajismo",
+      "Restauración",
+      "Revistas"
+    ]
+  ],
+  [
+    "Construcción",
+    "T082",
+    "",
+    [
+      "Ingeniería civil",
+      "Materiales de construcción",
+      "Infraestructura",
+      "Obras públicas",
+      "Presupuestos",
+      "Contratistas",
+      "Seguridad industrial",
+      "Maquinaria",
+      "Normas técnicas",
+      "Tecnología constructiva"
+    ]
+  ],
+  [
+    "Ingeniería",
+    "T083",
+    "",
+    [
+      "Ingeniería mecánica",
+      "Ingeniería eléctrica",
+      "Ingeniería electrónica",
+      "Ingeniería industrial",
+      "Ingeniería química",
+      "Ingeniería ambiental",
+      "Ingeniería aeroespacial",
+      "Ingeniería biomédica",
+      "Automatización",
+      "Robótica"
+    ]
+  ],
+  [
+    "Agricultura",
+    "T084",
+    "",
+    [
+      "Cultivos",
+      "Semillas",
+      "Suelo",
+      "Riego",
+      "Agricultura de precisión",
+      "Agricultura ecológica",
+      "Fertilizantes",
+      "Sanidad vegetal",
+      "Maquinaria agrícola",
+      "Investigación agropecuaria"
+    ]
+  ],
+  [
+    "Ganadería",
+    "T085",
+    "",
+    [
+      "Bovinos",
+      "Porcinos",
+      "Avicultura",
+      "Ovinocultura",
+      "Caprinocultura",
+      "Producción lechera",
+      "Nutrición animal",
+      "Sanidad animal",
+      "Genética animal",
+      "Agroindustria"
+    ]
+  ],
+  [
+    "Pesca",
+    "T086",
+    "",
+    [
+      "Pesca artesanal",
+      "Pesca industrial",
+      "Acuicultura",
+      "Maricultura",
+      "Pesca sostenible",
+      "Recursos pesqueros",
+      "Comercialización",
+      "Conservación marina",
+      "Regulación pesquera",
+      "Estadísticas pesqueras"
+    ]
+  ],
+  [
+    "Medio ambiente",
+    "T087",
+    "",
+    [
+      "Biodiversidad",
+      "Conservación",
+      "Deforestación",
+      "Contaminación",
+      "Reciclaje",
+      "Economía circular",
+      "Impacto ambiental",
+      "Áreas protegidas",
+      "Restauración ecológica",
+      "Educación ambiental"
+    ]
+  ],
+  [
+    "Clima",
+    "T088",
+    "",
+    [
+      "Meteorología",
+      "Pronósticos",
+      "Cambio climático",
+      "Emisiones",
+      "Adaptación",
+      "Mitigación",
+      "Fenómenos climáticos",
+      "Modelos climáticos",
+      "Observaciones",
+      "Alertas meteorológicas"
+    ]
+  ],
+  [
+    "Energía",
+    "T089",
+    "",
+    [
+      "Solar",
+      "Eólica",
+      "Hidráulica",
+      "Geotérmica",
+      "Biomasa",
+      "Hidrógeno",
+      "Almacenamiento",
+      "Redes eléctricas",
+      "Eficiencia energética",
+      "Energía nuclear"
+    ]
+  ],
+  [
+    "Agua",
+    "T090",
+    "",
+    [
+      "Agua potable",
+      "Saneamiento",
+      "Hidrología",
+      "Gestión hídrica",
+      "Desalinización",
+      "Tratamiento de aguas",
+      "Cuencas",
+      "Calidad del agua",
+      "Riego",
+      "Conservación del agua"
+    ]
+  ],
+  [
+    "Minería y metales",
+    "T091",
+    "",
+    [
+      "Oro",
+      "Plata",
+      "Cobre",
+      "Esmeraldas",
+      "Hierro",
+      "Níquel",
+      "Aluminio",
+      "Metales raros",
+      "Geología minera",
+      "Procesamiento de minerales"
+    ]
+  ],
+  [
+    "Industria alimentaria",
+    "T092",
+    "",
+    [
+      "Alimentos procesados",
+      "Bebidas",
+      "Control de calidad",
+      "Inocuidad",
+      "Distribución alimentaria",
+      "Innovación alimentaria",
+      "Embalaje",
+      "Tecnología de alimentos",
+      "Comercio mayorista",
+      "Normativa alimentaria"
+    ]
+  ],
+  [
+    "Gastronomía",
+    "T093",
+    "",
+    [
+      "Recetas",
+      "Cocina colombiana",
+      "Cocina internacional",
+      "Panadería",
+      "Pastelería",
+      "Cocina vegetariana",
+      "Restaurantes",
+      "Técnicas culinarias",
+      "Escuelas de cocina",
+      "Productos gourmet"
+    ]
+  ],
+  [
+    "Datos abiertos",
+    "T094",
+    "",
+    [
+      "Datos gubernamentales",
+      "Datos científicos",
+      "Datos económicos",
+      "Datos geográficos",
+      "Datos demográficos",
+      "Datos sanitarios",
+      "Datos ambientales",
+      "Datos deportivos",
+      "Datos empresariales",
+      "Datos culturales"
+    ]
+  ],
+  [
+    "Directorios web",
+    "T095",
+    "",
+    [
+      "Directorios temáticos",
+      "Directorios empresariales",
+      "Directorios profesionales",
+      "Buscadores web",
+      "Alternativas de sitios",
+      "Catálogos",
+      "Enciclopedias",
+      "Guías de recursos",
+      "Directorios académicos",
+      "Directorios regionales"
+    ]
+  ],
+  [
+    "Cine",
+    "T096",
+    "",
+    [
+      "Películas",
+      "Crítica cinematográfica",
+      "Festivales",
+      "Filmografías",
+      "Guiones",
+      "Cine independiente",
+      "Cine documental",
+      "Cine clásico",
+      "Cartelera",
+      "Producción cinematográfica"
+    ]
+  ],
+  [
+    "Videojuegos",
+    "T097",
+    "",
+    [
+      "PC",
+      "Consolas",
+      "Android",
+      "iOS",
+      "Independientes",
+      "Esports",
+      "Desarrollo de juegos",
+      "Comunidades",
+      "Reseñas",
+      "Distribución digital"
+    ]
+  ],
+  [
+    "Entretenimiento",
+    "T098",
+    "",
+    [
+      "Series",
+      "Animación",
+      "Comedia",
+      "Eventos",
+      "Espectáculos",
+      "Teatro",
+      "Manga",
+      "Cómics",
+      "Concursos",
+      "Streaming de vídeo"
+    ]
+  ],
+  [
+    "Comunidades",
+    "T099",
+    "",
+    [
+      "Foros",
+      "Redes sociales",
+      "Comunidades profesionales",
+      "Comunidades educativas",
+      "Comunidades de aficionados",
+      "Mensajería",
+      "Intercambio de ideas",
+      "Comunidades locales",
+      "Redes académicas",
+      "Voluntariado"
+    ]
+  ],
+  [
+    "Productividad",
+    "T100",
+    "",
+    [
+      "Gestión de tareas",
+      "Notas",
+      "Calendarios",
+      "Documentos",
+      "Hojas de cálculo",
+      "Colaboración",
+      "Gestión del tiempo",
+      "Automatización personal",
+      "Presentaciones",
+      "Gestión del conocimiento"
+    ]
+  ],
+  [
+    "Organizaciones sociales",
+    "T101",
+    "",
+    [
+      "ONG",
+      "Fundaciones",
+      "Asociaciones",
+      "Cooperativas",
+      "Voluntariado",
+      "Derechos civiles",
+      "Ayuda humanitaria",
+      "Desarrollo comunitario",
+      "Inclusión social",
+      "Filantropía"
+    ]
+  ],
+  [
+    "Animales",
+    "T102",
+    "",
+    [
+      "Mascotas",
+      "Veterinaria",
+      "Adopción",
+      "Bienestar animal",
+      "Fauna silvestre",
+      "Aves",
+      "Reptiles",
+      "Mamíferos",
+      "Conservación animal",
+      "Cuidado responsable"
+    ]
+  ],
+  [
+    "Infancia y familia",
+    "T103",
+    "",
+    [
+      "Crianza",
+      "Educación familiar",
+      "Actividades infantiles",
+      "Recursos familiares",
+      "Protección infantil",
+      "Apoyo parental",
+      "Conciliación familiar",
+      "Adolescencia",
+      "Desarrollo infantil",
+      "Servicios familiares"
+    ]
+  ],
+  [
+    "Sociología",
+    "T104",
+    "",
+    [
+      "Demografía",
+      "Desigualdad",
+      "Movimientos sociales",
+      "Urbanización",
+      "Migraciones",
+      "Sociología política",
+      "Sociología económica",
+      "Sociología cultural",
+      "Encuestas",
+      "Investigación social"
+    ]
+  ],
+  [
+    "Psicología",
+    "T105",
+    "",
+    [
+      "Psicología clínica",
+      "Psicología educativa",
+      "Psicología social",
+      "Psicología cognitiva",
+      "Neuropsicología",
+      "Psicología laboral",
+      "Psicología del desarrollo",
+      "Psicometría",
+      "Investigación psicológica",
+      "Orientación psicológica"
+    ]
+  ],
+  [
+    "Periodismo especializado",
+    "T106",
+    "",
+    [
+      "Periodismo científico",
+      "Periodismo económico",
+      "Periodismo deportivo",
+      "Periodismo cultural",
+      "Periodismo ambiental",
+      "Periodismo tecnológico",
+      "Periodismo investigativo",
+      "Periodismo internacional",
+      "Periodismo local",
+      "Periodismo multimedia"
+    ]
+  ],
+  [
+    "Lingüística",
+    "T107",
+    "",
+    [
+      "Fonética",
+      "Fonología",
+      "Sintaxis",
+      "Semántica",
+      "Pragmática",
+      "Lexicografía",
+      "Traducción",
+      "Interpretación",
+      "Corpus",
+      "Sociolingüística"
+    ]
+  ],
+  [
+    "Bibliotecología",
+    "T108",
+    "",
+    [
+      "Catalogación",
+      "Clasificación",
+      "Archivos",
+      "Bibliotecas",
+      "Preservación digital",
+      "Repositorios",
+      "Metadatos",
+      "Gestión documental",
+      "Alfabetización informacional",
+      "Servicios bibliotecarios"
+    ]
+  ],
+  [
+    "Industria manufacturera",
+    "T109",
+    "",
+    [
+      "Textiles",
+      "Automoción",
+      "Electrónica",
+      "Maquinaria",
+      "Química industrial",
+      "Metalurgia",
+      "Plásticos",
+      "Papel",
+      "Embalaje",
+      "Robótica industrial"
+    ]
+  ],
+  [
+    "Comercio internacional",
+    "T110",
+    "",
+    [
+      "Importaciones",
+      "Exportaciones",
+      "Aduanas",
+      "Aranceles",
+      "Tratados comerciales",
+      "Logística internacional",
+      "Puertos",
+      "Zonas francas",
+      "Estadísticas comerciales",
+      "Compras globales"
+    ]
+  ],
+  [
+    "Inmobiliaria",
+    "T111",
+    "",
+    [
+      "Venta de inmuebles",
+      "Alquiler",
+      "Propiedad comercial",
+      "Propiedad rural",
+      "Proyectos inmobiliarios",
+      "Tasaciones",
+      "Administración inmobiliaria",
+      "Inversión inmobiliaria",
+      "Portales",
+      "Normativa"
+    ]
+  ],
+  [
+    "Ciudades y movilidad",
+    "T112",
+    "",
+    [
+      "Transporte público",
+      "Movilidad peatonal",
+      "Ciclorrutas",
+      "Planeación urbana",
+      "Tránsito",
+      "Espacio público",
+      "Smart cities",
+      "Infraestructura urbana",
+      "Vivienda",
+      "Datos urbanos"
+    ]
+  ],
+  [
+    "Seguridad y emergencias",
+    "T113",
+    "",
+    [
+      "Protección civil",
+      "Bomberos",
+      "Emergencias médicas",
+      "Prevención de desastres",
+      "Alertas",
+      "Gestión del riesgo",
+      "Rescate",
+      "Primeros auxilios",
+      "Seguridad industrial",
+      "Protección comunitaria"
+    ]
+  ],
+  [
+    "Edición y publicaciones",
+    "T114",
+    "",
+    [
+      "Editoriales",
+      "Revistas",
+      "Autoedición",
+      "Corrección de estilo",
+      "Maquetación",
+      "Publicación digital",
+      "ISBN",
+      "Distribución",
+      "Imprentas",
+      "Traducción editorial"
+    ]
+  ],
+  [
+    "Educación especial",
+    "T115",
+    "",
+    [
+      "Accesibilidad",
+      "Discapacidad visual",
+      "Discapacidad auditiva",
+      "Neurodiversidad",
+      "Educación inclusiva",
+      "Recursos adaptados",
+      "Apoyo pedagógico",
+      "Lengua de señas",
+      "Tecnología asistiva",
+      "Diseño universal"
+    ]
+  ]
+]
